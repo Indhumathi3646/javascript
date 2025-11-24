@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body onkeydown="ab()">
+    <button onclick="a()">
+        click to demo
+
+    </button>
+    <button ondblclick="b()" onmousedown="c()"  onmouseup="console.log('mouse up')" onmousemove="console.log('mouse move')">
+        Dpouple click demo
+    </button>
+    <script>
+        function a(){
+            console.log('click function working')
+        }function b(){
+            alert("haiii")
+        }
+        function c(){
+            console.log('Mouse down work')
+        }
+   
+        function ab(){
+            console.log("Key down")
+        }
+        document.addEventListener('Keydown',(e)=>{
+            console.log(e.key,"Key down")
+        })
+        document.addEventListener('Keyup',(e)=>{
+            console.log(e.key,"Key up")
+        })
+        document.addEventListener('Keypress',(e)=>{
+            console.log(e.key,"Key press")
+        })
+      
+    </script>
+</body >
+</html>

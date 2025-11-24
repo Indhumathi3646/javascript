@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Axios Form Example</title>
+    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+</head>
+<body>
+    <h2>User Form</h2>
+    <form id="form">
+        <input type="text" id="name" placeholder="Enter Name" required><br><br>
+        <input type="number" id="age" placeholder="Enter Age" required><br><br>
+        <select id="gender" required>
+            <option value="" disabled selected>Select Gender</option>
+            <option value="Male">Male</option>
+            <option value="Female">Female</option>
+            <option value="Other">Other</option>
+        </select><br><br>
+        <input type="tel" id="number" placeholder="Enter Phone Number" required><br><br>
+        <input type="submit" value="Submit">
+    </form>
+
+    <h3>User List</h3>
+    <ol id="order"></ol>
+
+    <script>
+        const api = "https://688c4bf2cd9d22dda5cc9e5e.mockapi.io/data";
+        const form = document.getElementById("form");
+
+        // Submit form
+        form.addEventListener("submit", (e) => {
+            e.preventDefault();
+
+            const name = document.getElementById("name").value.trim();
+            const age = document.getElementById("age").value;
+            const gender = document.getElementById("gender").value;
+            const number = document.getElementById("number").value;
+
+            axios.post(api, { name, age, gender, number })
+                .then((res) => {
+                    alert("Data saved!");
+                    form.reset();
+                    fetchData();
+                })
+                .catch((err) => {
+                    console.error(err);
+                });
+        });
+
+        // Update function
+        function editUser(id) {
+            const newName = prompt("Enter the new name");
+            const newAge = prompt("Enter the new age");
+            const newGender = prompt("Enter the new gender");
+            const newNumber = prompt("Enter the new phone number");
+
+            axios.put(`${api}/${id}`, {
+                name: newName,
+                age: newAge,
+                gender: newGender,
+                number: newNumber
+            }).then((res) => {
+                alert("Data updated!");
+                fetchData();
+            }).catch((err) => {
+                console.error(err);
+            });
+        }
+
+        // Delete function
+        function deleteUser(id) {
+            axios.delete(`${api}/${id}`)
+                .then((res) => {
+                    alert("Data deleted!");
+                    fetchData();
+                })
+                .catch((err) => {
+                    console.error(err);
+                });
+        }
+
+        // Fetch data and display
+        function fetchData() {
+            axios.get(api)
+                .then((res) => {
+                    const order = document.getElementById("order");
+                    order.innerHTML = "";
+
+                    res.data.forEach((item) => {
+                        const li = document.createElement("li");
+                        li.innerHTML = `
+                            <strong>Name:</strong> ${item.name} |
+                            <strong>Age:</strong> ${item.age} |
+                            <strong>Gender:</strong> ${item.gender} |
+                            <strong>Phone:</strong> ${item.number}
+                        `;
+
+                        const editBtn = document.createElement("button");
+                        editBtn.textContent = "Edit";
+                        editBtn.onclick = () => editUser(item.id);
+
+                        const delBtn = document.createElement("button");
+                        delBtn.textContent = "Delete";
+                        delBtn.onclick = () => deleteUser(item.id);
+
+                        order.append(li, editBtn, delBtn);
+                    });
+                })
+                .catch((err) => {
+                    console.error(err);
+                });
+        }
+
+        // Load data on page load
+        fetchData();
+    </script>
+</body>
+</html>

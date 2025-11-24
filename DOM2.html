@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <a id="link"></a>
+
+    <em src="arraytask.html">go to that page</em>
+
+    <form action="">
+        <input type="text" id="myform" value="rasika">
+    </form>
+
+    <img
+      src="https://cdn.pixabay.com/photo/2024/05/26/10/15/bird-8788491_1280.jpg"
+      alt="bird"
+      id="img"
+      width="400px"
+    />
+
+    <script>
+        // link
+        let link = document.getElementById("link");
+        link.textContent="click me";
+        link.href = "facebook.com";
+        console.log(link.href)
+
+
+// body
+
+document.body.style.backgroundColor="lightblue";
+
+// document element
+
+let root = document.documentElement;
+console.log(root.tagName)
+
+// em
+
+let em = document.getElementById("em");
+
+console.log(em)
+
+// head
+console.log(document.head)
+console.log(document.head.children)
+
+// form
+
+let myform = document.getElementById("myform")
+
+console.log(myform.value)
+
+// image link
+
+let img = document.getElementById("img")
+console.log(img)
+
+// script
+console.log(document.scripts)
+
+// title
+console.log(document.title)
+    </script>
+  </body>
+</html>

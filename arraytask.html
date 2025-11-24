@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+
+        //To String
+         let word =["pi","ca","um","pop",23,34,33,21]
+             console.log(word.toString());
+
+             
+          //AT
+            let value=[12,49,89,59,98,38]
+            console.log(value.at(2))
+            console.log(value.at(3))
+            console.log(value.at(5))
+            delete value[3]
+            console.log(value)
+
+
+            //Join
+            let num1=[2,1,4,3,6,5,7,6,8,7,9,8]
+            console.log(num1.join('#'))
+            console.log(num1.join('-'))
+            console.log(num1.join('_'))
+            console.log(num1.join('@'))
+            console.log(num1.join('*'))
+            console.log(num1.join('%'))
+            console.log(num1.join('!'))
+            console.log(num1.join('>'))
+            console.log(num1.join('<'))
+            console.log(num1.join(','))
+            console.log(num1.join('^'))
+            
+
+            //delete
+            let num2 = {
+                name:'rasi',
+                age:20,
+                location:'erode',
+            }
+            delete num2.age;
+            console.log(num2)
+
+            //flat
+            let num3 =[1,2,[3,6,7]]
+            console.log(num3.flat())
+
+            //last indexOf
+            let num4 =[2,3,5,6,8,9,2,6,8,6,4,2]
+            console.log(num4.lastIndexOf(2))
+
+
+            // indexOf
+            let num =[2,3,5,6,8,9,2,6,8,6,4,2]
+            console.log(num.indexOf(8))
+            
+            //Find index
+            let num5 =[12,3,4,5,6,7,,88,9,3,2,2,4]  
+            let index = num5.indexOf(88)
+            console.log(index)
+
+            let number=[2,3,4,5,6,78,4,3,2,3,5,66]
+            let sorted=number.toSorted()
+            console.log(sorted)
+
+            let a=[2,4,6,7,99,80,90,78,67,567]
+            let reversed=a.toReversed()
+            console.log(reversed)
+
+            // let numbers=[221,34,56,45,32,78,76,81,23]
+            // let minimum=numbers.minimum()
+            // console.log(minimum)
+            
+            //remove duplicate elements
+            let arr =['a','s','d','e','a']
+            console.log([...new Set(arr)])
+            
+            //min and max 
+            // let min1=[1,2,3,4,4,3,43,556,78,9,54]
+            console.log(Math.min(2,3,4,5,6,6))
+            console.log(Math.max(5,7,6,7,8,9,4,3,6,9))
+
+            //Ascending and decending
+            let numb =[23,54,65,54,32,1,67,87,12,31,90]
+            console.log(numb.sort())
+            //Decending order
+            console.log(numb.reverse())
+
+            // let ass = prompt("enter the numbers")
+            // console.log(ass.sort())
+            // console.log(ass)
+
+    </script>
+</body>
+</html> 

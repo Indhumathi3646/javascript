@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+
+    <style>
+        
+      div {
+        padding: 20px;
+        background: linear-gradient(lightblue, lightyellow) no-repeat;
+        width: 350px;
+        height: 200px;
+        border: 6px solid black;
+        text-align: center;
+        border-radius: 500px;
+      }
+    </style>
+  </head>
+  <body>
+    <div>  
+      <h1>Guess The Number</h1>
+      <input id="guessnumber" />
+      <button onclick="check()">check</button>
+      <p id="result">You Are Wrong/Right</p>
+      <p id="score">score=10</p>
+    </div>
+
+    <script>
+      var guessnum = document.getElementById("guessnumber");
+      var result = document.getElementById("result");
+      var totscore = document.getElementById("score");
+      var randomnumber = Math.floor(Math.random() * 10);
+      var totscore = 10;
+      function check() {
+        var enterednumber = guessnumber.value;
+        if (randomnumber == enterednumber) {
+          console.log("right");
+          result.textContent = "Right";
+        } else {
+          totscore = totscore - 1;
+          score.textContent = "score:" + totscore;
+          console.log("Wrong");
+          result.textContent = "Wrong";
+        }
+      }
+    </script>
+  </body>
+</html>

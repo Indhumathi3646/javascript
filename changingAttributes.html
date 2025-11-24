@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+        .bg{
+            background-color: aqua;
+        }
+    </style>
+  </head>
+  <body>
+    <form action="">
+      <input type="text" name="uname" id="myform" />enter name:
+    </form>
+
+    <p id="mypara">
+      Lorem ipsum dolor, sit amet consectetur adipisicing elit. Fuga, optio.
+      Ullam soluta aperiam alias illum impedit non ut temporibus dolor totam!
+      Facilis, fuga reiciendis ducimus repellat totam facere porro iure.
+    </p>
+
+    <div id="container"></div>
+
+    <button onclick="a()">add</button>
+    <button onclick="b()">remove</button>
+    <button onclick="c()">toggle</button>
+
+    <script>
+
+        // get attributes
+        let myform = document.getElementById("myform")
+        console.log(myform.getAttribute("name"))
+
+        // set attributes
+        myform.setAttribute("placeholder","enter name")
+
+
+        function a(){
+            document.body.classList.add('bg');
+            console.log("bg")
+        }
+        function b(){
+            document.body.classList.remove('bg');
+        }
+
+
+        function c(){
+            document.body.classList.toggle('bg');
+        }
+
+        // creating element
+
+     let para = document.createElement("p");
+     para.textcontent ="his dfgh cghjkl";
+     para.setAttribute("id","para")
+
+     const btn1 = document.createElement("button");
+    btn1 .textcontent ="click me";
+     btn1.setAttribute("type","button")
+
+    //  append
+div = document.getElementById("container")
+
+    div.append(para) 
+    div.append(btn1)
+
+
+    console.log(para.getAttribute("id"))
+    console.log(btn1.getAttribute("type"))
+
+
+
+
+
+    </script>
+  </body>
+</html>

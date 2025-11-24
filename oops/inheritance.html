@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        class Student {
+            constructor(name,reg){
+                this.name =name;
+                this.reg =reg;
+
+            }
+            display(){
+                console.log(`Name : ${this.name}`);
+                console.log(`reg : ${this.reg}`);
+            }
+        }
+        class Mark extends Student {
+            constructor(name,reg,mark){
+                super(name,reg);
+                this.mark = mark;  
+            }
+        
+        disp(){
+            console.log(`Mark : ${this.mark}`)
+        }
+    } const stu1 = new Mark("indhu",1,99)
+        stu1.display()
+       stu1.disp()
+        const stu2 = new Mark("sai",2,98)
+        stu2.display()
+         
+
+
+    </script>
+</body>
+</html>

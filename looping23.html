@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let arr =[2,455,8,45,89];
+
+        // for of
+
+        for(let i of arr){
+            console.log("for of : "+i)
+        }
+
+        // for in
+
+        for(let i in arr){
+            console.log("for in : "+i)
+        }
+
+        // for each
+
+        arr.forEach((item,index)=>{
+            console.log("for each : "+ item,index)
+        })
+
+
+        // map
+        arr.map((item,index)=>{
+            console.log("map is : "+item)
+        })
+
+        // reduce
+
+        let val = arr.reduce((c,d)=>(c+d),0)
+        console.log(val)
+ 
+    </script>
+</body>
+</html>

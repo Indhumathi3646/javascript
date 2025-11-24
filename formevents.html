@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <title>Form Events Example</title>
+</head>
+<body>
+    <form id="myform">
+        <input type="text" id="username" placeholder="username"required><br><br>
+        <input type="email" id="email" placeholder="Email"required><br><br>
+        <button type="submit">Submit</button>
+        <button type="reset">Reset</button>
+    </form>
+    <script>
+        const form =document.getElementById("myform");
+        const username =document.getElementById("username");
+        const email =document.getElementById("email");
+
+        form.addEventListener("submit",function(e){
+            e.preventDefault();
+            console.log("Form submitted")
+        });
+        form.addEventListener("reset",function(){
+            console.log("Form Reset");
+        });
+
+        username.addEventListener("change", () => console.log("Username Changed"));
+        username.addEventListener("input", () => console.log("typing......"));
+        username.addEventListener("focus", () => console.log("Username Focused"));
+        username.addEventListener("blur", () => console.log("Username Blurred"));
+        username.addEventListener("select", () => console.log("Text selected"));
+       email.addEventListener("invalid", () => console.log("Invalid Emal"));
+    </script>
+</body>
+</html>

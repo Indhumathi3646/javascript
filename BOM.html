@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <button onclick="printDemo()">print</button>
+    <button onclick="pageopen()">open</button>
+    <button onclick="pageclose()">close</button>
+
+    <script>
+      console.log(window.location.href);
+      console.log(window.location.pathname);
+      console.log(window.location.hostname);
+      console.log(window.location.path);
+
+      document.cookie = "username = rasika" ,"password:indhu";
+      console.log(document.cookie)
+
+
+      function printDemo() {
+        print();
+      }
+
+      let page;ooo
+
+      function pageopen() {
+        page = open("https://www.w3schools.com/");
+      }
+
+      function pageclose() {
+        page.close();
+      }
+
+      // alert('welcome to BOM');
+      // confirm('click ok or cancel')
+      let n1 = prompt('enter the value')
+      console.log(n1)
+      console.log(typeof n1)
+
+      // numeric convesion
+      let n2=parseInt(prompt('enter'))
+      console.log(typeof n2)
+
+      // String conversion
+
+      // let name = String(n2)
+      // console.log( typeof name) 
+    </script>
+  </body>
+</html>

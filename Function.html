@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        // functions
+
+        // global variable
+        const name = "indhu";
+
+        // parameter
+        function a(a,b){
+
+            // local variable
+            let c=a*b;
+            console.log(c)
+            console.log("function working")
+            console.log("add is  : "+(a+b))
+        }
+        // arguments
+        a(1,2);
+
+        // return , call back , arrow
+
+        let x= ()=>{
+            return "first function"
+        }
+        let y= ()=>{
+            return "second function"
+        }
+
+        // call back
+        console.log(x(),y())
+
+
+        // function expression
+        let ab = function add(){
+            console.log("working")
+        }
+
+        // console.log(ab())
+ 
+
+
+        // set interval
+
+
+        let g = setInterval(function(){
+            console.log("set interval working")
+        },3000)
+        console.log(g)
+        clearInterval();
+
+        let gh = setTimeout(function(){
+            console.log("set timeout working")
+        },5000)
+        console.log(gh)
+        clearTimeout();
+
+        
+    </script>
+</body>
+</html>

@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <button onclick="printpage()">print</button>
+    <button onclick="openpage()">Open</button>
+    <button onclick="closepage()">Close</button>
+     <script>
+        //print
+        function printpage(){
+            print()
+        }
+
+        //open
+        let page;
+        function openpage(){
+            page=open('https://www.flipkart.com/')
+        }
+
+        //close
+        function closepage(){
+            page.close();
+        }
+        
+        alert('Welcome to our page')
+
+
+        let a=prompt('enter the number')
+        console.log(a)
+        console.log(typeof a)
+
+        //numeric conveersion
+        let a1=parseInt(prompt('Enter the number'))
+        console.log(a1)
+        console.log(typeof a1)
+
+
+        //string conversion
+        let name= String(a1)
+        console.log(typeof name)
+        
+        console.log(window.location.href);
+        console.log(window.location.pathname);
+        console.log(window.location.hostname);
+        console.log(window.location.path);
+        
+    </script>
+</body>
+</html>  

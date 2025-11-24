@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <!-- <div id="container"></div> -->
+  Enter the number: <input type="number" id="task">
+    
+ <script>
+    let input = document.getElementById("task")
+    if (task >= 1) {  
+        
+        if (task >= 1 && task <= 10) {
+            let img = document.createElement("img");
+            img.src = "panda.jpg";
+            img.alt = "Panda";
+            document.getElementById("task").appendChild(input);
+        } else if (task >= 11 && task <= 20) {
+            let img = document.createElement("img");
+            img.src = "cat.jpeg";
+            img.width="500"
+            img.alt = "Cat";
+            document.getElementById("container").appendChild(img);
+        } else if(task >= 21 && task <= 100 ) {
+            let img = document.createElement("img");
+            img.src = "dog.jpeg";
+            img.alt = "Dog";
+            document.getElementById("container").appendChild(img);
+        }
+
+    // } else {
+    //     alert("Your number is not valid");
+    }
+    </script>
+   
+  </body>
+</html>

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <button onclick="update()">Add</button><br><br><br>
+    <div id="result"></div>
+    <h1 id="test">Name</h1>
+    <button id="btn" onclick="button1()">Change color</button>
+    <button id="btn" onclick="button()">indhu</button>
+    <button id="btn" onclick="button()">vicky</button>
+    <button id="btn" onclick="button()">chintu</button>
+    <script>
+        var div=document.getElementById("result")
+        function update(){
+            var item=document.createElement("h1")
+            item.textContent="Indhu"
+            div.append(item)
+        }
+        var btn=document.getElementById("btn")
+        function button1(){
+            btn.style.backgroundColor="red"
+        }
+        var h1=document.getElementById("test")
+        function button(){
+            h1.textContent=event.target.textContent
+        }
+    </script>
+</body>
+</html>

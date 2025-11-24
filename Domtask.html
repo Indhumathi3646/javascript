@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <h1>Hello</h1>
+    <h2 id="wow">world</h2>
+
+   <ol class="list">
+    <li>hello</li>
+    <li>hello</li>
+    <li>hello</li>
+   </ol>
+   <ul class="list">
+    <li>world</li>
+    <li>world</li>
+    <li>world</li>
+    <li>world</li>
+   </ul>
+    <p id="val">
+      Lorem ipsum dolor sit amet consectetur adipisicing elit. Laborum adipisci
+      minus officiis beatae voluptatibus consequuntur quos magnam aperiam libero
+      debitis dignissimos neque nihil architecto, facilis quae. Voluptatem est
+      dolorem corporis.
+    </p>
+    <p id="val">
+      Lorem ipsum dolor sit amet consectetur adipisicing elit. Laborum adipisci
+      minus officiis beatae voluptatibus consequuntur quos magnam aperiam libero
+      debitis dignissimos neque nihil architecto, facilis quae. Voluptatem est
+      dolorem corporis.
+    </p>
+
+    <script>
+        let para=document.querySelectorAll("#val")
+        console.log(para)
+
+        let dom = document.getElementsByName("h1")
+        dom.innerHML="head"
+        console.log(dom)
+
+        let bee=document.getElementById("wow")
+        console.log(bee)
+
+        let bom=document.getElementsByClassName("list")
+        console.log(bom)
+
+        let tag=document.getElementsByTagName("h1")
+        tag.innerHML="document"
+        console.log(tag)
+    </script>
+  </body>
+</html>

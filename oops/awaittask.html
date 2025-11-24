@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+
+        let a=10
+        let b=20
+        c=a+b
+        d=a*b
+        result=a-b
+        result2=a/b
+        console.log("The subraction of two number is"+result)
+        console.log("The division of two number is"+result2)
+        function fetchData(){
+            return new Promise((resolve) => {
+              setTimeout(() => {
+                resolve("The addition of two numbers is"+c)
+               
+              }, 2000);  
+            })
+        }
+        function fetchData(){
+            return new Promise((resolve) => {
+              setTimeout(() => {
+                resolve("The addition of two numbers is"+d)
+               
+              }, 2000);   
+            })
+        }
+       
+        async function showData() {
+            console.log("Sum..........")
+            let result =await fetchData()
+            console.log(result)
+            console.log(c,d)
+        }
+        showData()
+    </script>
+</body>
+</html>

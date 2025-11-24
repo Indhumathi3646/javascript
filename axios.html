@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+</head>
+<body> 
+    <form action="" id="form">
+        <input type="text" id="name">  
+        <input type="number" id="age">
+        <input type="submit">
+    </form>
+    <ol id="order"></ol>
+
+    <script>
+        let api = "https://688c4bf2cd9d22dda5cc9e5e.mockapi.io/data"
+        let form = document.getElementById("form")
+        form.addEventListener("submit",(e)=>{ 
+               e.preventDefault()
+               let name = document.getElementById("name").value.trim()
+               let age= document.getElementById("age").value
+               console.log(name,age)
+               axios.post(api,{name,age}).then((res)=>{
+                console.log(res)
+                alert("data saved")
+               }).catch((err)=>{ 
+                console.log(err)
+               }) 
+        })
+        function demo(id){
+            let pro = prompt("Enter the new name")
+            axios.put(api+"/"+id,{name:pro,age:pro}).then((res)=>{
+                console.log(res)
+                alert("data updated")
+            }).catch((err)=>{
+                console.log(err)   
+            })
+        }
+        function del(id){
+            axios.delete(api+"/"+id).then((res)=>{
+                alert("data deleted!")
+                console.log(res)
+            }).catch((err)=>{
+                console.log(err) 
+            })
+        }
+        axios.get(api).then((res)=>{
+            let order = document.getElementById("order")
+            console.log(res.data)
+            let result = res.data
+            result.forEach((item,index)=>{
+                console.log(item.name)
+                console.log(item.age)
+                let li = document.createElement("li")
+                li.innerHTML=item.name
+                li.innerHTML=item.age
+                let button = document.createElement("button")
+                button.innerHTML="Edit"
+                button.onclick=()=>demo(item.id)
+                but = document.createElement("button")
+                but.innerHTML="Delete"
+                but.onclick=()=>del(item.id)
+                order.append(li,button,but)
+            })
+        })
+    </script>
+</body>
+</html>

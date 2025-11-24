@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>
+        welcome to the page 
+    </h1>
+
+    <img id="image" src="https://images.pexels.com/photos/414612/pexels-photo-414612.jpeg?cs=srgb&dl=pexels-souvenirpixels-414612.jpg&fm=jpg" alt="picture"
+    width="400px"><br><br>
+    <a  href="https://www.youtube.com/" id="link">Go to youtube</a>
+
+    <script>
+        
+        let image = document.getElementById('image')
+        // image.textContent='image'
+        image.setAttribute("src","https://cdn.pixabay.com/photo/2024/05/26/10/15/bird-8788491_1280.jpg")
+
+
+        let link =document.getElementById('link')
+       link.setAttribute("href","https://www.facebook.com/")
+        // link.serAttribute("link","https://www.facebook.com/")
+    </script>
+</body>
+</html>

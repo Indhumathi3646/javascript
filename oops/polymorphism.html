@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+<script>
+    class Animal{
+        display(pet){
+            console.log("Animal sounds")
+        }
+    }
+    class Pet1 extends Animal{
+        display(dog){
+            console.log("Bow Bow")
+        }
+
+    }
+    class Pet2 extends Pet1{
+        display(cat){
+            console.log("Meoww Meoww")
+        }
+
+    }
+    class Pet3 extends Pet2{
+        display(duck){
+            console.log("Back Back","hello")
+        }
+
+    }
+    const ani=new Animal()
+    const p1=new Pet1
+    const p2=new Pet2
+    const p3=new Pet3
+    ani.display()
+    p1.display()
+    p2.display()
+    p3.display()
+</script>
+</body>
+</html>

@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Count-Up Timer</title>
+</head>
+
+<body>
+
+<h1 id="timer">00:00:00</h1>
+
+<button onclick="start()">start</button>
+<button onclick="end()">end</button>
+
+
+<script>
+  let seconds = 0;
+   let timerInterval = null;
+
+  function formatTime(totalSeconds) {
+    let hrs = Math.floor(totalSeconds / 3600);
+    let mins = Math.floor((totalSeconds % 3600) / 60);
+    let secs = totalSeconds % 60;
+
+    // Manual zero-padding
+    let hrStr = hrs < 10 ? '0' + hrs : hrs;
+    let minStr = mins < 10 ? '0' + mins : mins;
+    let secStr = secs < 10 ? '0' + secs : secs;
+
+    return hrStr + ':' + minStr + ':' + secStr;
+  }
+
+    function start() {
+    // Only start if not already running
+    if (timerInterval === null) {
+      timerInterval = setInterval(() => {
+        document.getElementById('timer').textContent = formatTime(seconds);
+        seconds++;
+      }, 1000);
+    }
+  }
+
+  function end() {
+    clearInterval(timerInterval);
+    timerInterval = null;
+  }
+
+</script>
+
+
+
+</body>
+</html>

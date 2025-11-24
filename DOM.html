@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <h1 id="head">heading</h1>
+    <p class="para">
+      Lorem ipsum dolor sit amet consectetur adipisicing elit. Repellat odio
+      ipsa vero architecto illum debitis nam asperiores officiis, in facere
+      dolorem, cumque ut enim reiciendis. Quis explicabo blanditiis obcaecati
+      porro.
+    </p>
+    <ol class="para">
+      <li>list styles</li>
+    </ol>
+    <ul class="para">
+        <li>unorder list</li>
+    </ul>
+
+    <h2>tag</h2>
+    <h2>tag 2</h2>
+    <script>
+        // getElement by id
+        let head = document.getElementById("head");
+        head.innerHTML="head";
+        console.log(head)
+
+        // getElement by class name
+
+        let para = document.getElementsByClassName("para")
+        console.log(para[2])
+
+        // getelements by tag name
+
+        let h2 = document.getElementsByTagName("h2")
+         h2.innerHTML="get elements by tag name"
+        console.log(h2)
+
+        // query selector
+
+        let para2 = document.querySelector(".para");
+        console.log(para2)
+       
+
+        // query selector all
+        let element = document.querySelectorAll(".para")
+        console.log(element)
+    </script>
+  </body>
+</html>

@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+
+    <style>
+      .h1 {
+        background-color: grey;
+        font-size: large;
+      }
+      .bg {
+        background-repeat: no-repeat;
+        background-size: cover;
+        background-image: url(panda.jpg);
+
+        /* background: no-repeat; */
+      }
+      .p {
+        font-size: medium;
+      }
+    </style>
+  </head>
+  <body>
+    <h1 id="head">Attribute Selector</h1>
+    <button onclick="btn1()">Add</button>
+    <button onclick="btn2()">remove</button>
+    <button onclick="btn3()">toggle</button>
+    <p id="para"></p>
+
+    <p id="para">
+      
+    </p>
+    <script>
+      function btn1() {
+        document.body.classList.add("bg");
+        let head = document.getElementById("head");
+        console.log(head.textContent)
+        
+        function btn1(){
+          head.textContent="Welcome the the page"
+        }
+        // x.textContent="Welcome the the page"
+        // console.log("bg");
+        //  head.setAttribute("url","panda.jpg")
+      }
+      function btn2() {
+        document.body.classList.remove("bg");
+      }
+      function btn3() {
+        document.body.classList.toggle("bg");
+      }
+    </script>
+  </body>
+</html>

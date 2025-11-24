@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <div id="parent">
+      <p id="c1">
+        Lorem, ipsum dolor sit amet consectetur adipisicing elit. Vero
+        perspiciatis impedit eaque officia nisi amet laborum laboriosam, illo
+        facilis distinctio exercitationem maxime harum sed, odit ipsam
+        architecto nihil! Veritatis, modi.
+      </p>
+      <p id="c2"> Lorem, ipsum dolor sit amet consectetur adipisicing elit. Vero
+        perspiciatis impedit eaque o</p>
+      <p id="c3">Lorem, ipsum dolor sit amet consectet</p>
+      <p id="c4">paragraph</p>
+    </div>
+
+    <script>
+        let parent = document.getElementById("parent");
+        let c1 = document.getElementById("c1");
+        let c2 = document.getElementById("c2");
+        let c3 = document.getElementById("c3");
+        let c4 = document.getElementById("c4");
+
+        console.log(parent)
+        console.log(c3.parentNode)
+        console.log(c1.parentElement)
+        console.log(c1.nextSibling)
+        console.log(c1.nextElementSibling)
+        console.log(c4.previousElementSibling)
+        console.log(c4.previousSibling)
+    
+    </script>
+  </body>
+</html>

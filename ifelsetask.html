@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        // big
+
+        let a=60;
+        let b=60;
+        let c=60;
+
+        if(a>b){
+            console.log("A is big")
+        }
+        else if(b>c)
+        {
+            console.log("B is big")
+        }
+        else if(c>a){
+            console.log("C is big")
+        }
+        else{
+            console.log("Nothing happen!!")
+        }
+
+        //vote
+        let input=prompt("Enter your age?")
+        let age=parseInt(input)
+        if(age>=18){
+
+            console.log("you are eligible for vote!!")
+        }
+        else{
+            console.log("You are not eligible for vote!!")
+        }
+
+        let course=prompt("Select the course you want!!")
+
+        switch(course) 
+        {
+            case "javafullstack":
+                console.log("Welcome to java full stack! The payment of the course is 35,000 only/-")
+                break;
+            case "pythonfullstack":
+                console.log("Welcome to python full stack The payment of the course is 30,000 only/-!")
+                break;
+            case "MERNstack":
+                console.log("Welcome to MERN stack! The payment of the course is 40,000/- only")
+                break;
+                
+            default:
+                console.log("The course is not available")
+        }
+
+        //leap year
+        let year=prompt("Enter the year to find leap year or not!!")
+        year=parseInt(year);
+
+    if ((year % 4 === 0 && year % 100 !== 0) || (year % 400 === 0)) {
+
+        
+         
+            console.log("It  is leap year")
+         }
+         else{
+            console.log("It is not a leap year") 
+         }
+    
+    </script>
+</body>
+</html>

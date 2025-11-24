@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        // break
+        for(i=0; i<=10; i++){
+            if(i==7){
+                break;
+                
+            }
+            console.log(i)
+        }
+
+        console.log("Loop over array") 
+        let str=("1,2,3,7,8,9");
+        for(a=0; a<=str.length; a++){
+            console.log(str)  
+        }
+
+        console.log("Odd")
+        let n=1;
+        do{
+            if(n % 2!==0){
+                console.log(n)
+
+            }
+            n++;
+        }while(n <= 10);
+
+        console.log("Even")
+        let j=1;
+        while(j<=10){
+            if(j%2==0){
+            console.log(j)
+            }
+            j++; 
+        
+        }
+        console.log("Sum of numbers")
+        let tot=[12,3,6,78,98]
+        let ab = 0
+        for(i=0; i<tot.length; i++){
+            ab+= tot[i]
+        }console.log(ab)
+    </script>
+
+</body>
+</html>

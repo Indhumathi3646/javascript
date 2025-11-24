@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script>
+      class Demo {
+        display(age, place) {
+          console.log(`age is : ${age}`);
+          console.log(`age is : ${place}`);
+        }
+      }
+      val1 = new Demo();
+      val1.display(21, "erode");
+
+    class Employee{
+        display(name,age,address){
+            console.log(`Name is:${name}`);
+            console.log(`Age is:${age}`);
+            console.log(`place is:${address}`);
+           
+        }
+    }
+    class work{
+        display(designation){
+            console.log(`Designation is:${designation}`)
+        }
+    }
+
+    class salary{
+        display(salary){
+            console.log(`Salary is :${salary}`)
+        }
+    }
+     emp=new Employee();
+        emp.display("indhu",21,"Erode") 
+      
+
+        emp1=new work();
+        emp1.display("web developer")
+
+        emp2=new salary();
+        emp2.display(50000)
+    </script>
+  </body>
+</html>

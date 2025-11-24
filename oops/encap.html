@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        class Student{
+            getData(name,regno,course){
+                this.name=name;
+                this.regno=regno;
+                this.course=course; 
+            }
+        
+        disp(){
+            console.log(`Name is:${this.name}`)
+            console.log(`Regno is:${this.regno}`)
+            console.log(`course is:${this.course}`)
+        }
+    }
+    let stu1= new Student()
+    stu1.getData("indhu",11,"Javafullstack")
+    stu1.disp()
+    </script>
+</body>
+</html>

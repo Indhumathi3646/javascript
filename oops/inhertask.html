@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+   <script>
+    class parent{
+        constructor(house,land,properties){
+            this.house = house
+            this.land= land
+            this.properties =properties
+        }
+        display(){
+            console.log(`house:${this.house}`)
+            console.log(`land is:${this.land}`)
+            console.log(`properties is:${this.properties}`)
+        }
+    }
+    class child extends parent{
+        constructor(house,land,properties,assest){
+        super(house,land,properties);
+        this.assest=assest
+        }
+        disp(){
+            console.log(`assests is:${this.assest}`)
+        }
+    }
+
+    const mem1=new child(`farmhouse`,`emptyland`,`hotel`,`jewels`)
+    mem1.display()
+    mem1.disp()
+
+
+   </script> 
+</body>
+</html>

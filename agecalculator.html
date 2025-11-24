@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    fieldset{
+        text-align: center;
+        font-family: Arial, sans-serif;
+    background:linear-gradient(pink,lavender);
+    margin: 0;
+    padding: 0;
+    justify-content: center;
+    align-items: center;
+    color:gray;
+}
+input{
+    border-radius: 20px;
+    width: 200px;
+    height: 30px;
+    background:linear-gradient(lightgreen,lightyellow);
+}
+button{
+   padding: 10px;
+   border-radius: 10px ;
+   background: linear-gradient(lightblue,lightpink); 
+}
+</style>
+<body>
+    <fieldset> 
+    <h1>AGE CALCULATOR</h1>
+    <h2>Enter your birth date</h2>
+    <input id="bdate" type="date">
+    <h2>Current date</h2>
+    <input id="cdate" type="date"><br><br>
+    <button onclick="calculate()">Calculate</button>
+    <h3 id="result">Your Age</h3>
+</fieldset>
+
+<script>
+function calculate() {
+    const bdate = new Date(document.getElementById('bdate').value);
+    const current = new Date(document.getElementById('cdate').value);
+
+
+    let years = current.getFullYear() - bdate.getFullYear();
+    let months = current.getMonth() - bdate.getMonth();
+    let days = current.getDate() - bdate.getDate();
+
+    if (days < 0) {
+        // months--;
+        const prevMonth = new Date(current.getFullYear(), current.getMonth(), 0);
+        days += prevMonth.getDate();
+    }
+
+    if (months < 0) {
+        // years--;
+        months += 12; 
+    }
+
+    document.getElementById("result").innerText = `Age: ${years} years, ${months} months, and ${days} days`;
+}
+</script>
+
+</body>
+</html>
